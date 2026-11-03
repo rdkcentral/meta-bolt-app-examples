@@ -12,7 +12,7 @@ S = "${WORKDIR}/git"
 
 inherit cmake pkgconfig
 
-DEPENDS = "essos virtual/egl virtual/libgles2"
+DEPENDS = "essos firebolt-cpp-client virtual/egl virtual/libgles2"
 
 EXTRA_OECMAKE += " \
     -DFIREBOLT_TEST_BUILD_TESTS=OFF \
